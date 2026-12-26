@@ -12,7 +12,7 @@
 	
 	<!--Minimum without FLX_NO_GAMEPAD: 11.8, without FLX_NO_NATIVE_CURSOR: 11.2 -->
 	<set name="SWF_VERSION" value="11.8" />
-	
+
 	<!-- ____________________________ Window Settings ___________________________ -->
 	
 	<!--These window settings apply to all targets-->
@@ -36,9 +36,7 @@
 	<!-- _______________________________ Libraries ______________________________ -->
 
 	<haxelib name="flixel" />
-	<haxelib name="foxlite"/>
-	<haxelib name="flixel-animate"/>
-	<haxelib name="linc_squirrel"/>
+	<haxelib name="koalaty"/>
 
 	<!--In case you want to use the addons package-->
 	<!-- <haxelib name="flixel-addons" /> -->
@@ -63,6 +61,10 @@
 	<!--Disable the Native cursor api for Flash target-->
 	<!--<haxedef name="FLX_NO_NATIVE_CURSOR" />-->
 	
+	<!-- Can't have 3D without this. Can be added in other ways though like assigning a shader-->
+	<!-- <haxedef name="FLX_RENDER_TILE" /> -->
+	<haxedef name="openfl_no_shader_cache" />
+
 	<!--Optimise inputs, be careful you will get null errors if you don't use conditionals in your game-->
 	<haxedef name="FLX_NO_MOUSE" if="mobile" />
 	<haxedef name="FLX_NO_KEYBOARD" if="mobile" />

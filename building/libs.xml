@@ -13,15 +13,14 @@
 		<git name="flixel-addons" url="https://github.com/CodenameCrew/cne-flixel-addons" ref="dev" skipDeps="true"/>
 
 		<!-- CNE Core Libraries -->
-		<git name="flixel-animate" url="https://github.com/CodenameCrew/cne-flixel-animate" ref="experimental" skipDeps="true"/>
 		<git name="hscript-improved" url="https://github.com/CodenameCrew/hscript-improved" ref="codename-dev"/>
 		<lib name="hxWebSockets"/>
 
 		<!-- Other Libraries -->
-		<git name="linc_squirrel" url = "https://github.com/Sonamaker1/linc_squirrel/" skipDeps="true"/>
+		<!--<git name="linc_squirrel" url = "https://github.com/Sonamaker1/linc_squirrel/" skipDeps="true"/>-->
 		<git name="hxdiscord_rpc" url="https://github.com/CodenameCrew/cne-hxdiscord_rpc" ref="old" skipDeps="true"/>
 		<git name="hxvlc" url="https://github.com/CodenameCrew/cne-hxvlc" skipDeps="true"/>
-		<git name="foxlite" url="https://github.com/Sonamaker1/lite-refactor" skipDeps="true"/>
+		<git name="koalaty" url="https://github.com/Sonamaker1/Koalaty3d/" skipDeps="true"/>
 		<lib name="hxcpp-debug-server"/>
 		<lib name="markdown"/>
 		<lib name="nape-haxe4"/>
